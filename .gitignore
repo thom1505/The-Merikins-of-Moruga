@@ -1,0 +1,10 @@
+.env
+.env.*
+clips/
+renders/
+interviews/
+private/
+__pycache__/
+*.wav
+*.mov
+*.mxf
