@@ -1,7 +1,7 @@
 # The Merikins of Moruga
 **A journey toward freedom. A legacy in Trinidad.**
 
-An independently developed historical drama with documentary elements, centred on Merikin heritage in southern Trinidad. A proposed 10–15-minute pilot will combine fictional reconstructions with consented descendant interviews and documented historical context.
+An independently developed historical drama with documentary elements, centred on Merikin heritage in southern Trinidad. Episode 1, **A Place to Call Our Own**, has a complete 1,558-word development screenplay, with an estimated runtime of 12 minutes 42 seconds. It combines original fictional reconstruction and sourced documentary narration; consented descendant interviews can enrich a later cut.
 
 ## Watch the first concept teaser
 [Play or download the 16-second concept teaser](film/merikins-concept-teaser.mp4).
@@ -11,7 +11,8 @@ The teaser is an AI-generated visual reconstruction produced with HeyGen Video 1
 ## Production files
 
 - [Historical evidence register](research/sources.md)
-- [Story treatment and pilot screenplay](production/pilot-screenplay.md)
+- [Episode 1 — full screenplay and timing board (12:42 estimated)](production/episode-01-screenplay.md)
+- [Original pilot treatment and outline](production/pilot-screenplay.md)
 - [Character and visual continuity guide](production/characters.md)
 - [90-second trailer shot plan](production/trailer-plan.md)
 - [Trailer timing manifest](production/trailer.json)
@@ -26,6 +27,8 @@ During the War of 1812, formerly enslaved people joined the British Colonial Mar
 - [x] Historical source discovery and concept development
 - [x] First AI-generated opening scene and edited concept teaser
 - [x] Draft pilot structure, fictional character guide and trailer plan
+- [x] Full Episode 1 screenplay and timed production board
+- [ ] Screenplay approval and recorded table read; new video generations reserved
 - [ ] Descendant consultation and historical review
 - [ ] Voice-over, full trailer scenes and licensed soundtrack
 - [ ] Final edited pilot, accessibility captions and review
