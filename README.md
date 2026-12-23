@@ -3,6 +3,13 @@
 
 An independently developed historical drama with documentary elements, centred on Merikin heritage in southern Trinidad. Episode 1, **A Place to Call Our Own**, has a complete 1,558-word development screenplay, with an estimated runtime of 12 minutes 42 seconds. It combines original fictional reconstruction and sourced documentary narration; consented descendant interviews can enrich a later cut.
 
+## Watch Arrival in Fifth Company
+[Watch on the film website](https://thom1505.github.io/The-Merikins-of-Moruga/#watch) or [download the 47-second cinematic short](film/arrival-in-fifth-company.mp4).
+
+The short combines the opening footage with new moving scenes of a fictional family arriving and establishing a settlement. The public web version is 480p H.264/AAC for mobile playback. A 720p master is retained in the production project. It is a dramatic reconstruction, not archival footage or the completed episode.
+
+[Production and review notes](production/fifth-company-short-release.md).
+
 ## Watch the first concept teaser
 [Play or download the 16-second concept teaser](film/merikins-concept-teaser.mp4).
 
@@ -28,7 +35,8 @@ During the War of 1812, formerly enslaved people joined the British Colonial Mar
 - [x] First AI-generated opening scene and edited concept teaser
 - [x] Draft pilot structure, fictional character guide and trailer plan
 - [x] Full Episode 1 screenplay and timed production board
-- [ ] Screenplay approval and recorded table read; new video generations reserved
+- [x] First 47-second cinematic short — Arrival in Fifth Company
+- [ ] Screenplay approval and recorded table read
 - [ ] Descendant consultation and historical review
 - [ ] Voice-over, full trailer scenes and licensed soundtrack
 - [ ] Final edited pilot, accessibility captions and review
